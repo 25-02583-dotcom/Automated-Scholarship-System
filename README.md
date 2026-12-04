@@ -161,7 +161,7 @@ The project aims to:
 <br>
 
 <p align="center">
-<img width="702" alt="Admin Dashboard" src="https://github.com/25-02583-dotcom/Automated-Scholarship-System/blob/main/Screenshot-Sample/Screenshot%20(161).png">
+<img width="702" alt="Admin Dashboard" src="Screenshot-Sample/2b0ce0d5-8396-4cfe-85b7-47589c634ddb.jpg">
    <br>
   <em><strong>Figure 2.4: Scholarship Program and Disbursement Management.</strong> Interface for configuring new scholarship grants and tracking allowance release statuses (Pending or Released).</em>
 </p>
