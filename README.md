@@ -118,7 +118,7 @@ The project aims to:
 <br>
 
 <p align="center">
-   <img width="702" alt="Admin Dashboard" src="https://github.com/25-02583-dotcom/Automated-Scholarship-System/blob/main/Screenshot-Sample/Screenshot%20(152).png">
+   <img width="702" alt="Admin Dashboard" src="https://github.com/25-02583-dotcom/Automated-Scholarship-System/blob/main/Screenshot-Sample/Screenshot%20(240).png">
    <br>
   <em><strong>Figure 1.5: Scholarship Program Catalog.</strong> Applicants can search and review available grants—including eligibility criteria and benefits—before proceeding with an application.</em>
 </p>
@@ -137,7 +137,7 @@ The project aims to:
 ### Administrator Module
 
 <p align="center">
-<img width="702" alt="Student Dashboard" src="https://github.com/25-02583-dotcom/Automated-Scholarship-System/blob/main/Screenshot-Sample/Screenshot%20(155).png">
+<img width="702" alt="Student Dashboard" src="Screenshot-Sample/Screenshot (248.1).png">
    <br>
    <em><strong>Figure 2.1: Administrator Authentication.</strong> System administrators access the management interface by selecting the Admin role on the main login portal.</em>
 </p>
@@ -145,7 +145,7 @@ The project aims to:
 <br>
 
 <p align="center">
-<img width="702" alt="Apply Form" src="https://github.com/25-02583-dotcom/Automated-Scholarship-System/blob/main/Screenshot-Sample/Screenshot%20(156).png">
+<img width="702" alt="Apply Form" src="Screenshot-Sample/Screenshot (248).png">
    <br>
   <em><strong>Figure 2.2: Administrator Portal Dashboard.</strong> The central management hub enabling administrators to review applications, monitor fund disbursements, add new scholarship programs, and generate system reports.</em>
 </p>
@@ -153,7 +153,7 @@ The project aims to:
 <br>
 
 <p align="center">
-<img width="702" alt="Admin Dashboard" src="https://github.com/25-02583-dotcom/Automated-Scholarship-System/blob/main/Screenshot-Sample/Screenshot%20(158).png">
+<img width="702" alt="Admin Dashboard" src="Screenshot-Sample/Screenshot (262).png">
    <br>
   <em><strong>Figure 2.3: Application Review and Validation.</strong> Administrators inspect submitted applicant details, verify uploaded supporting documents, and approve or reject scholarship entries.</em>
 </p>
